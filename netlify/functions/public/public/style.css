@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--tg-theme-bg-color, #ffffff);
+  color: var(--tg-theme-text-color, #000000);
+  padding: 16px;
+}
+h1 { font-size: 20px; margin-bottom: 16px; }
+.card {
+  background: var(--tg-theme-secondary-bg-color, #f5f5f5);
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+.card a {
+  color: var(--tg-theme-link-color, #2481cc);
+  text-decoration: none;
+  font-weight: 600;
+}
+.date { font-size: 12px; opacity: 0.6; margin-top: 4px; }
